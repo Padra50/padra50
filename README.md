@@ -25,7 +25,6 @@ const padra50 = {
   status:    "learning in public",
   currently: ["building small projects", "reading other people's code"],
   motto:     "i dont really know what im doing — yet",
-  askMeAbout: "anything, i'll probably google it with you",
 };
 ```
 
